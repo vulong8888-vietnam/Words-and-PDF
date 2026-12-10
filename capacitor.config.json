@@ -1,0 +1,7 @@
+{
+  "appId": "vn.docxpdfstudio.app",
+  "appName": "DOCX PDF Studio",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
